@@ -1,0 +1,9 @@
+{
+  "apps": [
+    {
+      "name": "TJSWEB",
+      "script": "npm",
+      "args": "run start"
+    }
+  ]
+}
